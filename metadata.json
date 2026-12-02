@@ -1,0 +1,6 @@
+{
+  "name": "GOODLUCK SHOEMART",
+  "description": "Editorial footwear storefront featuring curated sneakers, formal leather shoes, runners, and loafers with UPI checkout and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

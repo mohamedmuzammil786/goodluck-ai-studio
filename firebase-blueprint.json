@@ -1,0 +1,252 @@
+{
+  "entities": {
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator record for GOODLUCK SHOEMART console access.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the administrator.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified Google email address of the administrator.",
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Administrator display name.",
+          "maxLength": 120
+        },
+        "addedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when admin access was granted."
+        }
+      },
+      "required": ["uid", "email", "displayName", "addedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Curated footwear catalog item displayed in GOODLUCK SHOEMART.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "description": "Numeric catalog identifier."
+        },
+        "name": {
+          "type": "string",
+          "description": "Product display title.",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "brand": {
+          "type": "string",
+          "description": "Footwear studio or brand name.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Sneakers", "Formal", "Running", "Loafers & Boots"],
+          "description": "Footwear silhouette category."
+        },
+        "price": {
+          "type": "number",
+          "description": "Unit price in INR."
+        },
+        "rating": {
+          "type": "number",
+          "description": "Average customer rating."
+        },
+        "reviewCount": {
+          "type": "integer",
+          "description": "Number of customer reviews."
+        },
+        "sizes": {
+          "type": "array",
+          "description": "Available UK sizes."
+        },
+        "stock": {
+          "type": "string",
+          "enum": ["In Stock", "Only 3 Left", "Only 2 Left", "Out of Stock"],
+          "description": "Current inventory availability label."
+        },
+        "img": {
+          "type": "string",
+          "description": "Product image URL or compressed data URI.",
+          "maxLength": 500000
+        },
+        "desc": {
+          "type": "string",
+          "description": "Product editorial summary.",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "upperMaterial": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "soleConstruction": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "lining": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "craftOrigin": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "careNote": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "brand",
+        "category",
+        "price",
+        "rating",
+        "reviewCount",
+        "sizes",
+        "stock",
+        "img",
+        "desc",
+        "upperMaterial",
+        "soleConstruction",
+        "lining",
+        "craftOrigin",
+        "careNote",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer footwear order with UPI or COD payment verification and delivery address.",
+      "type": "object",
+      "properties": {
+        "orderId": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 32,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "invoiceNumber": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "customerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "placedAt": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "estimatedDelivery": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "items": {
+          "type": "array",
+          "description": "Purchased footwear items."
+        },
+        "subtotal": {
+          "type": "number"
+        },
+        "shipping": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "paymentMethod": {
+          "type": "string",
+          "enum": ["upi", "cod"]
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["Paid", "Pending"]
+        },
+        "paymentRef": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "payeeUpiId": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "address": {
+          "type": "object",
+          "description": "Customer shipping address and contact details."
+        },
+        "stageIndex": {
+          "type": "integer"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "orderId",
+        "invoiceNumber",
+        "customerUid",
+        "placedAt",
+        "estimatedDelivery",
+        "items",
+        "subtotal",
+        "shipping",
+        "total",
+        "paymentMethod",
+        "paymentStatus",
+        "paymentRef",
+        "address",
+        "stageIndex",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin identities allowed to manage products and orders."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable footwear catalog managed exclusively by admins."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders containing PII, readable only by the order owner or admins."
+    }
+  }
+}

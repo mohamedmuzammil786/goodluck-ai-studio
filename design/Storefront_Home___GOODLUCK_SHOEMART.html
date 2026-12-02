@@ -1,0 +1,940 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOODLUCK SHOEMART — Editorial Footwear</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d55f3995bbafe454===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1E6B3A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E1B19',
+        'light-on-primary-container': '#F3E0C8',
+        'light-secondary': '#6A5C4A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F3E0C8',
+        'light-on-secondary-container': '#241A0C',
+        'light-tertiary': '#3A2F1F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EAE3DA',
+        'light-on-tertiary-container': '#1C1C19',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#ECE0D9',
+        'light-on-surface-variant': '#4D4540',
+        'light-outline': '#7E7570',
+        'light-outline-variant': '#D0C4BE',
+        'light-inverse-surface': '#1C1C19',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#CCC5C2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F3E0C8',
+        'dark-on-primary': '#1C1917',
+        'dark-primary-container': '#2E2925',
+        'dark-on-primary-container': '#F3E0C8',
+        'dark-secondary': '#D6C4AD',
+        'dark-on-secondary': '#241A0C',
+        'dark-secondary-container': '#544736',
+        'dark-on-secondary-container': '#F3E0C8',
+        'dark-tertiary': '#C6C6C6',
+        'dark-on-tertiary': '#1C1C19',
+        'dark-tertiary-container': '#2A2A27',
+        'dark-on-tertiary-container': '#E5E2DD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#4D4540',
+        'dark-on-surface-variant': '#D0C4BE',
+        'dark-outline': '#998F89',
+        'dark-outline-variant': '#4D4540',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#1C1C19',
+        'dark-inverse-primary': '#625D5B',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '240ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Announcement Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-4 text-center">
+      <p class="font-label text-label-sm tracking-wider uppercase" data-design-text-token="label-sm">
+        Complimentary Express Delivery Across India on Orders Above ₹2,999
+      </p>
+    </div>
+
+    <!-- Shared Navigation Shell -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="mobile-menu-btn" type="button" aria-label="Open menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+          <a href="#home" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-md">G</span>
+            <span class="font-headline text-title-lg tracking-wide text-light-on-surface" data-design-text-token="title-lg">GOODLUCK SHOEMART</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8">
+          <a href="#home" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-0.5 transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#shop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Categories</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#shop" aria-label="Search footwear" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </a>
+          <button id="open-bag-btn" type="button" aria-label="Open Shopping Bag" data-component-id="header-bag-button" data-component-type="button" data-component-variant="with-icon" class="relative inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span class="hidden sm:inline" data-design-text-token="label-md">Bag</span>
+            <span id="header-bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-light-outline-variant/60 bg-light-surface-container-low px-4 py-4">
+        <nav class="flex flex-col gap-3">
+          <a href="#home" class="mobile-nav-link font-label text-label-lg text-light-primary py-1.5" data-design-text-token="label-lg">Home</a>
+          <a href="#shop" class="mobile-nav-link font-label text-label-lg text-light-on-surface-variant py-1.5" data-design-text-token="label-lg">Shop</a>
+          <a href="#categories" class="mobile-nav-link font-label text-label-lg text-light-on-surface-variant py-1.5" data-design-text-token="label-lg">Categories</a>
+          <a href="#about" class="mobile-nav-link font-label text-label-lg text-light-on-surface-variant py-1.5" data-design-text-token="label-lg">About Us</a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg text-light-on-surface-variant py-1.5" data-design-text-token="label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section id="home" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 lg:pt-10 lg:pb-16">
+        <div class="relative overflow-hidden rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col items-start gap-6">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm uppercase tracking-wider">
+              <span data-design-text-token="label-sm">Autumn / Winter Collection</span>
+            </span>
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Crafted Silhouettes for Every Step.
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Discover hand-finished full-grain leather dress shoes, minimalist court sneakers, and cushioned runners curated by GOODLUCK SHOEMART.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#shop" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Explore Collection</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <button type="button" onclick="quickCategoryFilter(&#39;Sneakers&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-high">
+                <span data-design-text-token="label-lg">Shop Sneakers</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-3 gap-6 pt-4 border-t border-light-outline-variant/60 w-full max-w-md">
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">100%</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Full-Grain Leather</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">30-Day</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Fit Guarantee</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">4.9★</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Verified Rating</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 h-full min-h-[340px] lg:min-h-[540px] relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDq9yWCCkc5tRmfi5kohATBoWPlS2DdgQz9CKQMPnFBVNp0B7v-o2KNlWW22FeX9-afQ47e2z-pnpPpZlW3fpNdBbVNUKpNfGU9s-p8SNmq4t7VTQ4RZBBWCfs7-WvLLCySLq92FI_k8CjVbd-eGs_mfqsSLr971r7LUl5c_ltCHdSVpkWIPgf2xyWaY_WE-obimxKp7t36jRTvCOipAXxx0kBeqtbg7v_UV0Aptl1uQjZuc_LsIYU" alt="GOODLUCK SHOEMART signature cream leather sneakers and black derby shoe on warm travertine stone" class="w-full h-full object-cover" data-stitch-original-src="5cb754ec68714571===../../images/hero_footwear.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Section -->
+      <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Shop by Category</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Select a silhouette to filter the catalog instantly.</p>
+          </div>
+          <button type="button" onclick="quickCategoryFilter(&#39;All&#39;)" class="font-label text-label-lg text-light-primary hover:underline self-start sm:self-auto" data-design-text-token="label-lg">
+            View All Footwear →
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <button type="button" onclick="quickCategoryFilter(&#39;Sneakers&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left rounded-xl bg-light-surface-container-lowest p-5 border border-light-outline-variant/50 shadow-sm flex flex-col justify-between gap-4 transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6657d1njxv7yhsE_jDMYUJj29JGAYq3MpvxOwwbFa8sslJ-Jfxs_mDcCqLVdh68k_s7ZF_iZDtOWLU9E7oaFxV7sDVdNb1NnAyTrx2U5cP3v-ftUYA0WbKBEyP2rnJwAkgPvnII-oKfmh0GSZqmy11hX0NJEGz4ZgIiVGe9hmadUSj_-41NmAoebvsco_vOfVxJWUL1-3J5y6dPawBTomPFqC9Ad6syBg_GJFhCYwetjCcNQrq_LxkGftE6o" alt="Minimalist Cream Court Sneaker" class="w-full h-full object-cover transition-transform duration-card-hover hover:scale-105" data-stitch-original-src="dd33c7bf462262b5===../../images/shoe_sneaker_cream.jpg">
+            </div>
+            <div class="flex items-center justify-between w-full">
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sneakers</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Court &amp; lifestyle silhouettes</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="quickCategoryFilter(&#39;Formal&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left rounded-xl bg-light-surface-container-lowest p-5 border border-light-outline-variant/50 shadow-sm flex flex-col justify-between gap-4 transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDim150iAsQvGa4li-nnR76j1iF3rEKE18J_lwSO_cf6vNvv4R9WeRQDwixgiDr_v47x4qdecc6oudnzxFUq-icgtHrZqg3G00_zhKbrYhcxcY_kqXECwrOKfa5D7feiy8KJHGrOodctZMaMj3IL6fZxOgaJCO6u-AvB-MeYIMwL3NncLjIen8210d5HkU3lQwMnn0T__P4Fzfhb_J0JhKYiGqzn8_2BIhuu_KaJQ33nHxbPtfobMUJ1esW" alt="Black Leather Derby Dress Shoe" class="w-full h-full object-cover transition-transform duration-card-hover hover:scale-105" data-stitch-original-src="2e12b34eafecbbba===../../images/shoe_derby_black.jpg">
+            </div>
+            <div class="flex items-center justify-between w-full">
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Formal Leather</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Derbies, Oxfords &amp; tailored pairs</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="quickCategoryFilter(&#39;Running&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left rounded-xl bg-light-surface-container-lowest p-5 border border-light-outline-variant/50 shadow-sm flex flex-col justify-between gap-4 transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5Jil8H6MiGxfpNcjUs89ooFGjfVm1BBawJa8_Nx_ZKDjo2c_yNop_JqjZKIqmwwMJTWKo2d51MAQZWiKBBtR0hzEE9jfIMHI3u93_8iTqAheZZ-o4g-pVzYNsn25y3rdZBUWqN6raHQw89MAZCbvzbh9qrjemiwN0Slos4OD3rbV50VRC0tp2W-kpaU-0R8L0Wf67J_tm4kKnRrFwXOVZeFLrYkeCqGfmd63wojQ37FFYXKPhzup2MQ3N" alt="Onyx Knit Performance Runner" class="w-full h-full object-cover transition-transform duration-card-hover hover:scale-105" data-stitch-original-src="7f76449f56aed9a6===../../images/shoe_runner_onyx.jpg">
+            </div>
+            <div class="flex items-center justify-between w-full">
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Running</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Engineered knit &amp; responsive foam</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+
+          <button type="button" onclick="quickCategoryFilter(&#39;Loafers &amp; Boots&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="text-left rounded-xl bg-light-surface-container-lowest p-5 border border-light-outline-variant/50 shadow-sm flex flex-col justify-between gap-4 transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-lg bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXEKAeQztxwDKZTmIALJnAh5iP-hv6dYD4fRrWCzz8bb7eBNesixPu-tidpi1QVfry_6biocgQDQWWKtH3gCd_Oss3z75jlxSc0Vh0yg9I7tXOZkDvjMIscB6gHC12dMg9lE_S8YW1Lpfn5c1Na7cRJRLrZJRahYwKbjzr9OvfMmvgSj0NzWJna0Oa4LfDNDkLs-CFkeO9yV2soeilx3I862hRb1w-lEiMeCwrRpDjF8DPohD7fNahVD424RE86g" alt="Espresso Suede Penny Loafer" class="w-full h-full object-cover transition-transform duration-card-hover hover:scale-105" data-stitch-original-src="3f6a31c791f2f205===../../images/shoe_loafer_espresso.jpg">
+            </div>
+            <div class="flex items-center justify-between w-full">
+              <div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Loafers &amp; Boots</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Slip-on suede &amp; Chelsea boots</p>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface" aria-hidden="true">arrow_forward</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Shop Catalog & Filters Section -->
+      <section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Curated Footwear</h2>
+            <p id="catalog-count" class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">Showing 8 of 8 curated pairs</p>
+          </div>
+
+          <!-- Search Input -->
+          <div class="w-full md:w-80">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1">
+              <span class="sr-only">Search footwear</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[20px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+                <input id="search-input" type="search" placeholder="Search shoes, brands, styles..." class="w-full rounded-full border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary transition-colors duration-state-change">
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-5 mb-8 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <!-- Category Chips -->
+            <div class="flex flex-wrap items-center gap-2" id="category-chips">
+              <button type="button" data-category="All" class="cat-chip px-4 py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change" aria-pressed="true">All</button>
+              <button type="button" data-category="Sneakers" class="cat-chip px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-secondary-container/60 transition-colors duration-state-change" aria-pressed="false">Sneakers</button>
+              <button type="button" data-category="Formal" class="cat-chip px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-secondary-container/60 transition-colors duration-state-change" aria-pressed="false">Formal</button>
+              <button type="button" data-category="Running" class="cat-chip px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-secondary-container/60 transition-colors duration-state-change" aria-pressed="false">Running</button>
+              <button type="button" data-category="Loafers &amp; Boots" class="cat-chip px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-secondary-container/60 transition-colors duration-state-change" aria-pressed="false">Loafers &amp; Boots</button>
+            </div>
+
+            <button id="clear-filters-btn" type="button" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-light-on-surface font-label text-label-md hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+              <span data-design-text-token="label-md">Reset Filters</span>
+            </button>
+          </div>
+
+          <!-- Brand, Size, Price Controls -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-light-outline-variant/50">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Brand</span>
+              <select id="brand-filter" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                <option value="All">All Brands</option>
+                <option value="Goodluck Heritage">Goodluck Heritage</option>
+                <option value="Veloce Studio">Veloce Studio</option>
+                <option value="AeroStride">AeroStride</option>
+                <option value="Craft &amp; Co">Craft &amp; Co</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Size (UK)</span>
+              <select id="size-filter" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                <option value="All">All Sizes</option>
+                <option value="6">UK 6</option>
+                <option value="7">UK 7</option>
+                <option value="8">UK 8</option>
+                <option value="9">UK 9</option>
+                <option value="10">UK 10</option>
+                <option value="11">UK 11</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-sm">Price Range</span>
+              <select id="price-filter" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                <option value="All">Any Price</option>
+                <option value="under-4500">Under ₹4,500</option>
+                <option value="4500-7000">₹4,500 – ₹7,000</option>
+                <option value="above-7000">Above ₹7,000</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Loading Skeleton State (hidden by default, briefly shown on filter/reset) -->
+        <div id="catalog-loading" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+          <div class="rounded-xl bg-light-surface-container-low p-4 h-80 animate-pulse flex flex-col gap-4">
+            <div class="aspect-[4/3] rounded-lg bg-light-surface-container-high"></div>
+            <div class="h-4 w-2/3 rounded bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/3 rounded bg-light-surface-container-high"></div>
+          </div>
+          <div class="rounded-xl bg-light-surface-container-low p-4 h-80 animate-pulse flex flex-col gap-4">
+            <div class="aspect-[4/3] rounded-lg bg-light-surface-container-high"></div>
+            <div class="h-4 w-2/3 rounded bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/3 rounded bg-light-surface-container-high"></div>
+          </div>
+          <div class="rounded-xl bg-light-surface-container-low p-4 h-80 animate-pulse hidden lg:flex flex-col gap-4">
+            <div class="aspect-[4/3] rounded-lg bg-light-surface-container-high"></div>
+            <div class="h-4 w-2/3 rounded bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/3 rounded bg-light-surface-container-high"></div>
+          </div>
+          <div class="rounded-xl bg-light-surface-container-low p-4 h-80 animate-pulse hidden lg:flex flex-col gap-4">
+            <div class="aspect-[4/3] rounded-lg bg-light-surface-container-high"></div>
+            <div class="h-4 w-2/3 rounded bg-light-surface-container-high"></div>
+            <div class="h-4 w-1/3 rounded bg-light-surface-container-high"></div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
+
+        <!-- Empty Filter State -->
+        <div id="catalog-empty" class="hidden rounded-xl bg-light-surface-container-low border border-light-outline-variant/60 p-12 text-center flex flex-col items-center gap-4">
+          <span class="material-symbols-outlined text-[40px] text-light-outline" aria-hidden="true">search_off</span>
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">No matching footwear found</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Try clearing one of your active filters or searching for another silhouette.
+          </p>
+          <button type="button" onclick="resetAllFilters()" class="px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+            Show All Footwear
+          </button>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section id="about" class="bg-light-surface-container-low border-y border-light-outline-variant/50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <div class="aspect-[4/3] rounded-xl overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant/50 shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAudJBkNRwaWzRCreCbj1U0qB5ymaJKUiMySdYaVCPeoxhDdpFKaubLheQJiEugAdSAdenW-KNEk9CD6NqGiEoXNPD91ApThoRcBC1WCZEFuXkM3smHfWpKQTRGKWVyI3dmfyUjoyL9wWjiTasoaZXWt4TyJbQBUuWJGMu6UyIH9lyvcGToR0y7Wxfx4aYeQKctOXH-kiHnVgDyYndMzrvMCqJB6F527jg4ijCtMZAfupXVlTczNHLEtVo" alt="Handcrafted cognac leather Oxford shoe at GOODLUCK SHOEMART" class="w-full h-full object-cover" data-stitch-original-src="a9e73134fe5eded0===../../images/shoe_oxford_tan.jpg">
+            </div>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-5">
+            <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Our Story</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Built on Proportion, Leather, and Everyday Ease.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Founded in 1998, GOODLUCK SHOEMART bridges heritage shoemaking with modern cushioned geometry. Every pair is inspected for stitch density, arch support, and balanced weight before leaving our studio.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="rounded-lg bg-light-surface-container-lowest p-4 border border-light-outline-variant/40">
+                <h3 class="font-title text-title-md text-light-on-surface mb-1" data-design-text-token="title-md">Ethically Sourced Hides</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vegetable-tanned leathers and breathable organic cotton linings.</p>
+              </div>
+              <div class="rounded-lg bg-light-surface-container-lowest p-4 border border-light-outline-variant/40">
+                <h3 class="font-title text-title-md text-light-on-surface mb-1" data-design-text-token="title-md">Direct-to-Door Value</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Studio pricing without traditional retail markups, backed by instant UPI checkout.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Order Tracking Quick Access -->
+      <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">Visit &amp; Connect</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Need Sizing Advice or Order Help?</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Our footwear specialists are available Monday to Saturday, 10:00 AM – 7:00 PM IST.
+            </p>
+            <div class="flex flex-col gap-3 pt-2">
+              <div class="flex items-center gap-3 text-light-on-surface">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">42 Linking Road, Bandra West, Mumbai 400050</span>
+              </div>
+              <div class="flex items-center gap-3 text-light-on-surface">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">call</span>
+                <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">+91 22 4890 3120</span>
+              </div>
+              <div class="flex items-center gap-3 text-light-on-surface">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">mail</span>
+                <span class="font-body text-body-md" data-design-text-token="body-md">care@goodluckshoemart.in</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 sm:p-8 shadow-sm flex flex-col gap-4">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Send a Message</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Your Name</span>
+                <input id="contact-name" type="text" required placeholder="Rohan Kapoor" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Email or Phone</span>
+                <input id="contact-email" type="text" required placeholder="rohan@domain.in" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Message</span>
+              <textarea id="contact-msg" rows="3" required placeholder="Ask about sizing, leather care, or bulk orders..." class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+            <div class="flex items-center justify-between gap-4 pt-1">
+              <span id="contact-status" class="font-body text-body-sm text-success hidden" data-design-text-token="body-sm">Message received. We will reply within 4 business hours.</span>
+              <button type="submit" class="ml-auto px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+                Send Inquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-3">
+          <span class="font-headline text-title-lg" data-design-text-token="title-lg">GOODLUCK SHOEMART</span>
+          <p class="font-body text-body-sm text-light-on-primary/75" data-design-text-token="body-sm">
+            Modern footwear crafted in small batches with timeless black, white, and warm beige restraint.
+          </p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase tracking-wider text-light-on-primary-container" data-design-text-token="label-md">Shop</span>
+          <a href="#shop" class="font-body text-body-sm text-light-on-primary/80 hover:text-light-on-primary">All Footwear</a>
+          <a href="#categories" class="font-body text-body-sm text-light-on-primary/80 hover:text-light-on-primary">Sneakers &amp; Runners</a>
+          <a href="#categories" class="font-body text-body-sm text-light-on-primary/80 hover:text-light-on-primary">Formal Leather</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase tracking-wider text-light-on-primary-container" data-design-text-token="label-md">Customer Care</span>
+          <a href="../order-tracking/OrderConfirmationAndTracking.html" class="font-body text-body-sm text-light-on-primary/80 hover:text-light-on-primary">Track Your Order</a>
+          <a href="../checkout-upi/CheckoutUpi.html" class="font-body text-body-sm text-light-on-primary/80 hover:text-light-on-primary">Checkout &amp; UPI</a>
+          <a href="#contact" class="font-body text-body-sm text-light-on-primary/80 hover:text-light-on-primary">30-Day Returns</a>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase tracking-wider text-light-on-primary-container" data-design-text-token="label-md">Payments</span>
+          <p class="font-body text-body-sm text-light-on-primary/80" data-design-text-token="body-sm">Instant UPI QR, GPay, PhonePe, Paytm &amp; Cards</p>
+          <p class="font-mono text-mono-md text-light-on-primary-container" data-design-text-token="mono-md">goodluckshoemart@okaxis</p>
+        </div>
+      </div>
+      <div class="border-t border-light-on-primary/15 py-4 px-4 text-center">
+        <p class="font-body text-body-sm text-light-on-primary/70" data-design-text-token="body-sm">© 2026 GOODLUCK SHOEMART. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Quick View Product Detail Modal -->
+  <div id="product-modal" class="hidden fixed inset-0 z-50 bg-light-scrim/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-light-surface-container-lowest rounded-xl max-w-3xl w-full overflow-hidden shadow-xl border border-light-outline-variant grid grid-cols-1 md:grid-cols-2">
+      <div class="bg-light-surface-container-low p-6 flex flex-col justify-between gap-4">
+        <div class="aspect-[4/3] rounded-lg overflow-hidden bg-light-surface-container-lowest">
+          <img id="modal-img" src alt class="w-full h-full object-cover">
+        </div>
+        <div class="flex items-center justify-between">
+          <span id="modal-stock" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success/10 text-success font-label text-label-sm">In Stock</span>
+          <a href="../product-detail/ProductDetail.html" class="font-label text-label-md text-light-primary hover:underline">Full Product Page →</a>
+        </div>
+      </div>
+      <div class="p-6 sm:p-8 flex flex-col justify-between gap-5">
+        <div>
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <span id="modal-brand" class="font-label text-label-sm uppercase tracking-wider text-light-secondary"></span>
+              <h3 id="modal-title" class="font-headline text-headline-md text-light-on-surface mt-0.5"></h3>
+            </div>
+            <button id="close-modal-btn" type="button" aria-label="Close product preview" class="w-9 h-9 rounded-full border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <p id="modal-price" class="font-headline text-title-lg text-light-on-surface tabular-nums mt-2"></p>
+          <p id="modal-desc" class="font-body text-body-md text-light-on-surface-variant mt-3"></p>
+
+          <div class="mt-5">
+            <span class="font-label text-label-md text-light-on-surface block mb-2">Select Size (UK)</span>
+            <div id="modal-sizes" class="grid grid-cols-4 gap-2"></div>
+          </div>
+        </div>
+
+        <button id="modal-add-btn" type="button" class="w-full py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          Add to Bag
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div id="bag-drawer-backdrop" class="hidden fixed inset-0 z-50 bg-light-scrim/45 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+    <div class="bg-light-surface-container-lowest w-full max-w-md min-h-screen flex flex-col justify-between shadow-2xl border-l border-light-outline-variant">
+      <div class="p-6 border-b border-light-outline-variant/60 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Shopping Bag</h2>
+          <span id="drawer-bag-count" class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">0</span>
+        </div>
+        <button id="close-bag-btn" type="button" aria-label="Close shopping bag" class="w-9 h-9 rounded-full border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="bag-items-container" class="flex-1 overflow-y-auto p-6 flex flex-col gap-4"></div>
+
+      <!-- Empty Cart State -->
+      <div id="bag-empty-state" class="hidden flex-1 p-8 flex flex-col items-center justify-center text-center gap-4">
+        <span class="material-symbols-outlined text-[48px] text-light-outline" aria-hidden="true">shopping_bag</span>
+        <h3 class="font-headline text-headline-md text-light-on-surface">Your bag is empty</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant">Add a pair from our curated footwear collection to begin checkout.</p>
+        <button type="button" onclick="closeBagDrawer()" class="px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">
+          Explore New Arrivals
+        </button>
+      </div>
+
+      <div id="bag-footer" class="p-6 border-t border-light-outline-variant/60 bg-light-surface-container-low flex flex-col gap-4">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+            <span>Subtotal</span>
+            <span id="bag-subtotal" class="tabular-nums">₹0</span>
+          </div>
+          <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+            <span>Express Shipping</span>
+            <span id="bag-shipping" class="tabular-nums text-success">Free</span>
+          </div>
+          <div class="flex items-center justify-between font-title text-title-lg text-light-on-surface pt-2 border-t border-light-outline-variant/50">
+            <span>Total</span>
+            <span id="bag-total" class="tabular-nums">₹0</span>
+          </div>
+        </div>
+        <a href="../checkout-upi/CheckoutUpi.html" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg text-center hover:bg-light-primary-container transition-colors duration-state-change">
+          Proceed to Checkout
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-6 right-6 z-50 px-5 py-3 rounded-full bg-light-primary text-light-on-primary shadow-lg font-label text-label-md flex items-center gap-2">
+    <span class="material-symbols-outlined text-[18px] text-light-secondary-container" aria-hidden="true">check_circle</span>
+    <span id="toast-msg">Added to Shopping Bag</span>
+  </div>
+
+  <script data-stitch-original-script="2e12b34eafecbbba===../../images/shoe_derby_black.jpg|||dd33c7bf462262b5===../../images/shoe_sneaker_cream.jpg|||7f76449f56aed9a6===../../images/shoe_runner_onyx.jpg|||3f6a31c791f2f205===../../images/shoe_loafer_espresso.jpg|||87bb93a238aecd13===../../images/shoe_chelsea_boot.jpg|||ee545f358c8faa7c===../../images/shoe_trainer_beige.jpg|||a9e73134fe5eded0===../../images/shoe_oxford_tan.jpg|||8ab19fdaa7dde291===../../images/shoe_slide_sand.jpg|||dd33c7bf462262b5===../../images/shoe_sneaker_cream.jpg|||2e12b34eafecbbba===../../images/shoe_derby_black.jpg">
+    const PRODUCTS = [
+      { id: 1, name: "Kensington Leather Derby", brand: "Goodluck Heritage", category: "Formal", price: 6499, rating: 4.9, sizes: [7, 8, 9, 10, 11], stock: "In Stock", img: "https://lh3.googleusercontent.com/aida/ALJJyrDim150iAsQvGa4li-nnR76j1iF3rEKE18J_lwSO_cf6vNvv4R9WeRQDwixgiDr_v47x4qdecc6oudnzxFUq-icgtHrZqg3G00_zhKbrYhcxcY_kqXECwrOKfa5D7feiy8KJHGrOodctZMaMj3IL6fZxOgaJCO6u-AvB-MeYIMwL3NncLjIen8210d5HkU3lQwMnn0T__P4Fzfhb_J0JhKYiGqzn8_2BIhuu_KaJQ33nHxbPtfobMUJ1esW", desc: "Full-grain calfskin derby with breathable leather lining and stacked heel." },
+      { id: 2, name: "Verona Cream Court Sneaker", brand: "Veloce Studio", category: "Sneakers", price: 4899, rating: 4.8, sizes: [6, 7, 8, 9, 10], stock: "In Stock", img: "https://lh3.googleusercontent.com/aida/ALJJyrB6657d1njxv7yhsE_jDMYUJj29JGAYq3MpvxOwwbFa8sslJ-Jfxs_mDcCqLVdh68k_s7ZF_iZDtOWLU9E7oaFxV7sDVdNb1NnAyTrx2U5cP3v-ftUYA0WbKBEyP2rnJwAkgPvnII-oKfmh0GSZqmy11hX0NJEGz4ZgIiVGe9hmadUSj_-41NmAoebvsco_vOfVxJWUL1-3J5y6dPawBTomPFqC9Ad6syBg_GJFhCYwetjCcNQrq_LxkGftE6o", desc: "Minimalist low-top court silhouette in supple cream nappa leather." },
+      { id: 3, name: "Stratos Onyx Knit Runner", brand: "AeroStride", category: "Running", price: 5499, rating: 4.7, sizes: [7, 8, 9, 10, 11], stock: "In Stock", img: "https://lh3.googleusercontent.com/aida/ALJJyrA5Jil8H6MiGxfpNcjUs89ooFGjfVm1BBawJa8_Nx_ZKDjo2c_yNop_JqjZKIqmwwMJTWKo2d51MAQZWiKBBtR0hzEE9jfIMHI3u93_8iTqAheZZ-o4g-pVzYNsn25y3rdZBUWqN6raHQw89MAZCbvzbh9qrjemiwN0Slos4OD3rbV50VRC0tp2W-kpaU-0R8L0Wf67J_tm4kKnRrFwXOVZeFLrYkeCqGfmd63wojQ37FFYXKPhzup2MQ3N", desc: "Engineered 3D knit upper paired with dual-density responsive cushioning." },
+      { id: 4, name: "Milano Espresso Penny Loafer", brand: "Craft & Co", category: "Loafers & Boots", price: 7299, rating: 4.9, sizes: [7, 8, 9, 10], stock: "Only 3 Left", img: "https://lh3.googleusercontent.com/aida/ALJJyrBXEKAeQztxwDKZTmIALJnAh5iP-hv6dYD4fRrWCzz8bb7eBNesixPu-tidpi1QVfry_6biocgQDQWWKtH3gCd_Oss3z75jlxSc0Vh0yg9I7tXOZkDvjMIscB6gHC12dMg9lE_S8YW1Lpfn5c1Na7cRJRLrZJRahYwKbjzr9OvfMmvgSj0NzWJna0Oa4LfDNDkLs-CFkeO9yV2soeilx3I862hRb1w-lEiMeCwrRpDjF8DPohD7fNahVD424RE86g", desc: "Hand-stitched suede penny loafer with flexible leather outsole." },
+      { id: 5, name: "Mayfair Leather Chelsea Boot", brand: "Goodluck Heritage", category: "Loafers & Boots", price: 8499, rating: 4.9, sizes: [8, 9, 10, 11], stock: "In Stock", img: "https://lh3.googleusercontent.com/aida/ALJJyrDMumrsPtb8d7de5Uq1tFc1M2vW9L5EKGAD3d1DrIrakkny_KMnv76nbnVtQXWqsCvku1EPAzJK2IOg68GDmfHG2j0SUumxRiL4qTJQy2wMtPI427nIik8nB_9Wj8j1mxKJOvQwZUTbvo4CnrkRbLPwYlxBO_CVGC3etGJTnyIMOTx7IEkMUR2Ne3XDrzx-_Ogvn5-nE_xWu39cLclrmHen-CBM1y3Za2mquvD60TceJJ7T56A0HuMl1Mlx8g", desc: "Ankle-high calfskin Chelsea boot with elasticated gussets and storm welt." },
+      { id: 6, name: "Sandstone Retro Trainer", brand: "Veloce Studio", category: "Sneakers", price: 4299, rating: 4.6, sizes: [6, 7, 8, 9, 10], stock: "In Stock", img: "https://lh3.googleusercontent.com/aida/ALJJyrB4hODCHEJdnt1SdneHeNGBbHmolc_mmm_Sljr-ZZCFlj1SQ_mxgI72ncjj9-5UPM7ulmL-RWd3QHSHlpdenWQJHobnC62-Of4qvHT6Sx0heher4RiDVX6Vi_-Py5pukESBxgJeno9mYOcKS-tJkskZqpCztb0ukzym_SW_wzHbu7BCxxmCR7EfuQzKP6AaYQ9To29NBSD3Jsj72jlP6YWcZu4FI36LhSPOqbJlaIXCYPwo5LUL32XOMeY6XA", desc: "Warm beige suede and mesh retro runner built for all-day city walking." },
+      { id: 7, name: "Savile Cognac Cap-Toe Oxford", brand: "Goodluck Heritage", category: "Formal", price: 7899, rating: 4.8, sizes: [7, 8, 9, 10], stock: "Only 2 Left", img: "https://lh3.googleusercontent.com/aida/ALJJyrAudJBkNRwaWzRCreCbj1U0qB5ymaJKUiMySdYaVCPeoxhDdpFKaubLheQJiEugAdSAdenW-KNEk9CD6NqGiEoXNPD91ApThoRcBC1WCZEFuXkM3smHfWpKQTRGKWVyI3dmfyUjoyL9wWjiTasoaZXWt4TyJbQBUuWJGMu6UyIH9lyvcGToR0y7Wxfx4aYeQKctOXH-kiHnVgDyYndMzrvMCqJB6F527jg4ijCtMZAfupXVlTczNHLEtVo", desc: "Burnished tan leather Oxford with closed lacing and memory-foam footbed." },
+      { id: 8, name: "Solis Molded Leather Mule", brand: "Craft & Co", category: "Loafers & Boots", price: 3699, rating: 4.7, sizes: [6, 7, 8, 9, 10], stock: "In Stock", img: "https://lh3.googleusercontent.com/aida/ALJJyrC2Sb1cb6G9qWAYFL51ZNscAdZsxAREl9qjAIlZwKU79hpsUgg3Ps73qmCadaFb4g6kQkbI4tTE-_Zq_GuUWnMh6vWa5G6KeyjQ-gzwot0EZRlGAvmUs0HVvCcaBOAFUUeCF_1w7Rv5ngv1F4gohwCXuV5YhTprZMM6q40oY6YtI11XPADT8g6k-vUNYmCX_xifm_5fc57tWrznKl8dTTRZLxbaAdf6DDWUes26UZIktNa7DFwGathB_w", desc: "Contoured cork-and-leather slip-on mule for effortless studio wear." }
+    ];
+
+    let state = {
+      category: "All",
+      brand: "All",
+      size: "All",
+      price: "All",
+      search: "",
+      bag: [
+        { id: 2, name: "Verona Cream Court Sneaker", brand: "Veloce Studio", price: 4899, size: 9, qty: 1, img: "https://lh3.googleusercontent.com/aida/ALJJyrB6657d1njxv7yhsE_jDMYUJj29JGAYq3MpvxOwwbFa8sslJ-Jfxs_mDcCqLVdh68k_s7ZF_iZDtOWLU9E7oaFxV7sDVdNb1NnAyTrx2U5cP3v-ftUYA0WbKBEyP2rnJwAkgPvnII-oKfmh0GSZqmy11hX0NJEGz4ZgIiVGe9hmadUSj_-41NmAoebvsco_vOfVxJWUL1-3J5y6dPawBTomPFqC9Ad6syBg_GJFhCYwetjCcNQrq_LxkGftE6o" },
+        { id: 1, name: "Kensington Leather Derby", brand: "Goodluck Heritage", price: 6499, size: 9, qty: 1, img: "https://lh3.googleusercontent.com/aida/ALJJyrDim150iAsQvGa4li-nnR76j1iF3rEKE18J_lwSO_cf6vNvv4R9WeRQDwixgiDr_v47x4qdecc6oudnzxFUq-icgtHrZqg3G00_zhKbrYhcxcY_kqXECwrOKfa5D7feiy8KJHGrOodctZMaMj3IL6fZxOgaJCO6u-AvB-MeYIMwL3NncLjIen8210d5HkU3lQwMnn0T__P4Fzfhb_J0JhKYiGqzn8_2BIhuu_KaJQ33nHxbPtfobMUJ1esW" }
+      ]
+    };
+
+    try {
+      const saved = localStorage.getItem("gl_shoemart_bag");
+      if (saved) state.bag = JSON.parse(saved);
+    } catch (e) {}
+
+    function saveBag() {
+      try { localStorage.setItem("gl_shoemart_bag", JSON.stringify(state.bag)); } catch (e) {}
+    }
+
+    function formatINR(n) {
+      return "₹" + n.toLocaleString("en-IN");
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = msg;
+      t.classList.remove("hidden");
+      setTimeout(() => t.classList.add("hidden"), 2400);
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("product-grid");
+      const empty = document.getElementById("catalog-empty");
+      const countEl = document.getElementById("catalog-count");
+
+      const filtered = PRODUCTS.filter(p => {
+        if (state.category !== "All" && p.category !== state.category) return false;
+        if (state.brand !== "All" && p.brand !== state.brand) return false;
+        if (state.size !== "All" && !p.sizes.includes(Number(state.size))) return false;
+        if (state.price === "under-4500" && p.price >= 4500) return false;
+        if (state.price === "4500-7000" && (p.price < 4500 || p.price > 7000)) return false;
+        if (state.price === "above-7000" && p.price <= 7000) return false;
+        if (state.search.trim()) {
+          const q = state.search.toLowerCase();
+          if (!p.name.toLowerCase().includes(q) && !p.brand.toLowerCase().includes(q) && !p.category.toLowerCase().includes(q)) return false;
+        }
+        return true;
+      });
+
+      countEl.textContent = `Showing ${filtered.length} of ${PRODUCTS.length} curated pairs`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      grid.innerHTML = filtered.map(p => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="rounded-xl bg-light-surface-container-lowest p-4 shadow-sm border border-light-outline-variant/40 flex flex-col justify-between gap-4 transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:shadow-md"
+        >
+          <div class="flex flex-col gap-3">
+            <button type="button" onclick="openProductModal(${p.id})" class="relative aspect-[4/3] w-full overflow-hidden rounded-lg bg-light-surface-container-low text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-card-hover hover:scale-105">
+            </button>
+            <header class="flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase tracking-wider text-light-secondary" data-design-text-token="label-sm">${p.brand}</span>
+                <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[14px] text-warning" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                  ${p.rating}
+                </span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${p.name}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">${formatINR(p.price)}</p>
+            </header>
+          </div>
+          <footer class="flex items-center gap-2 pt-1">
+            <button
+              type="button"
+              onclick="addToBag(${p.id}, 9)"
+              class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change hover:bg-light-primary-container"
+            >
+              <span data-design-text-token="label-md">Add to Bag</span>
+            </button>
+            <button
+              type="button"
+              onclick="openProductModal(${p.id})"
+              aria-label="Quick view ${p.name}"
+              class="w-10 h-10 rounded-full border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change"
+            >
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+            </button>
+          </footer>
+        </article>
+      `).join("");
+    }
+
+    function triggerLoadingAndRender() {
+      const loader = document.getElementById("catalog-loading");
+      const grid = document.getElementById("product-grid");
+      grid.classList.add("hidden");
+      loader.classList.remove("hidden");
+      setTimeout(() => {
+        loader.classList.add("hidden");
+        grid.classList.remove("hidden");
+        renderCatalog();
+      }, 180);
+    }
+
+    function quickCategoryFilter(cat) {
+      state.category = cat;
+      document.querySelectorAll(".cat-chip").forEach(btn => {
+        const active = btn.dataset.category === cat;
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+        btn.className = active
+          ? "cat-chip px-4 py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change"
+          : "cat-chip px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-secondary-container/60 transition-colors duration-state-change";
+      });
+      renderCatalog();
+      document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function resetAllFilters() {
+      state.category = "All";
+      state.brand = "All";
+      state.size = "All";
+      state.price = "All";
+      state.search = "";
+      document.getElementById("brand-filter").value = "All";
+      document.getElementById("size-filter").value = "All";
+      document.getElementById("price-filter").value = "All";
+      document.getElementById("search-input").value = "";
+      quickCategoryFilter("All");
+    }
+
+    function addToBag(productId, size = 9) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      const existing = state.bag.find(item => item.id === productId && item.size === size);
+      if (existing) existing.qty += 1;
+      else state.bag.push({ id: p.id, name: p.name, brand: p.brand, price: p.price, size, qty: 1, img: p.img });
+      saveBag();
+      renderBag();
+      showToast(`${p.name} (UK ${size}) added`);
+    }
+
+    function updateBagQty(index, delta) {
+      state.bag[index].qty += delta;
+      if (state.bag[index].qty <= 0) state.bag.splice(index, 1);
+      saveBag();
+      renderBag();
+    }
+
+    function renderBag() {
+      const container = document.getElementById("bag-items-container");
+      const emptyState = document.getElementById("bag-empty-state");
+      const footer = document.getElementById("bag-footer");
+      const totalQty = state.bag.reduce((sum, i) => sum + i.qty, 0);
+      const subtotal = state.bag.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const shipping = subtotal >= 2999 || subtotal === 0 ? 0 : 199;
+
+      document.getElementById("header-bag-count").querySelector("span").textContent = totalQty;
+      document.getElementById("drawer-bag-count").textContent = totalQty;
+      document.getElementById("bag-subtotal").textContent = formatINR(subtotal);
+      document.getElementById("bag-shipping").textContent = shipping === 0 ? "Free" : formatINR(shipping);
+      document.getElementById("bag-total").textContent = formatINR(subtotal + shipping);
+
+      if (state.bag.length === 0) {
+        container.classList.add("hidden");
+        footer.classList.add("hidden");
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      container.classList.remove("hidden");
+      footer.classList.remove("hidden");
+
+      container.innerHTML = state.bag.map((item, idx) => `
+        <div class="flex gap-4 p-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant/40">
+          <img src="${item.img}" alt="${item.name}" class="w-20 h-20 rounded-md object-cover bg-light-surface-container-lowest">
+          <div class="flex-1 flex flex-col justify-between">
+            <div>
+              <h4 class="font-title text-title-md text-light-on-surface">${item.name}</h4>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Size: UK ${item.size} · ${item.brand}</p>
+            </div>
+            <div class="flex items-center justify-between pt-2">
+              <div class="inline-flex items-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-2 py-0.5">
+                <button type="button" onclick="updateBagQty(${idx}, -1)" aria-label="Decrease quantity" class="w-6 h-6 flex items-center justify-center text-light-on-surface hover:text-light-primary">−</button>
+                <span class="font-label text-label-md tabular-nums">${item.qty}</span>
+                <button type="button" onclick="updateBagQty(${idx}, 1)" aria-label="Increase quantity" class="w-6 h-6 flex items-center justify-center text-light-on-surface hover:text-light-primary">+</button>
+              </div>
+              <span class="font-label text-label-lg text-light-on-surface tabular-nums">${formatINR(item.price * item.qty)}</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    let modalSelectedSize = 9;
+    let modalProductId = null;
+
+    function openProductModal(id) {
+      const p = PRODUCTS.find(x => x.id === id);
+      if (!p) return;
+      modalProductId = id;
+      modalSelectedSize = p.sizes[Math.floor(p.sizes.length / 2)];
+      document.getElementById("modal-img").src = p.img;
+      document.getElementById("modal-img").alt = p.name;
+      document.getElementById("modal-brand").textContent = p.brand;
+      document.getElementById("modal-title").textContent = p.name;
+      document.getElementById("modal-price").textContent = formatINR(p.price);
+      document.getElementById("modal-desc").textContent = p.desc;
+      document.getElementById("modal-stock").textContent = p.stock;
+      renderModalSizes(p.sizes);
+      document.getElementById("product-modal").classList.remove("hidden");
+    }
+
+    function renderModalSizes(sizes) {
+      document.getElementById("modal-sizes").innerHTML = sizes.map(s => {
+        const active = s === modalSelectedSize;
+        return `<button type="button" onclick="selectModalSize(${s})" class="py-2 rounded border font-label text-label-md transition-colors ${active ? 'bg-light-primary text-light-on-primary border-light-primary' : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:border-light-primary'}">UK ${s}</button>`;
+      }).join("");
+    }
+
+    function selectModalSize(s) {
+      modalSelectedSize = s;
+      const p = PRODUCTS.find(x => x.id === modalProductId);
+      if (p) renderModalSizes(p.sizes);
+    }
+
+    function closeBagDrawer() {
+      document.getElementById("bag-drawer-backdrop").classList.add("hidden");
+    }
+
+    document.getElementById("open-bag-btn").addEventListener("click", () => {
+      renderBag();
+      document.getElementById("bag-drawer-backdrop").classList.remove("hidden");
+    });
+    document.getElementById("close-bag-btn").addEventListener("click", closeBagDrawer);
+    document.getElementById("close-modal-btn").addEventListener("click", () => document.getElementById("product-modal").classList.add("hidden"));
+    document.getElementById("modal-add-btn").addEventListener("click", () => {
+      if (modalProductId) addToBag(modalProductId, modalSelectedSize);
+      document.getElementById("product-modal").classList.add("hidden");
+    });
+
+    document.getElementById("mobile-menu-btn").addEventListener("click", () => {
+      document.getElementById("mobile-nav").classList.toggle("hidden");
+    });
+
+    document.querySelectorAll(".cat-chip").forEach(btn => {
+      btn.addEventListener("click", () => quickCategoryFilter(btn.dataset.category));
+    });
+    document.getElementById("brand-filter").addEventListener("change", e => { state.brand = e.target.value; triggerLoadingAndRender(); });
+    document.getElementById("size-filter").addEventListener("change", e => { state.size = e.target.value; triggerLoadingAndRender(); });
+    document.getElementById("price-filter").addEventListener("change", e => { state.price = e.target.value; triggerLoadingAndRender(); });
+    document.getElementById("search-input").addEventListener("input", e => { state.search = e.target.value; renderCatalog(); });
+    document.getElementById("clear-filters-btn").addEventListener("click", resetAllFilters);
+
+    document.getElementById("contact-form").addEventListener("submit", e => {
+      e.preventDefault();
+      document.getElementById("contact-status").classList.remove("hidden");
+      e.target.reset();
+    });
+
+    renderCatalog();
+    renderBag();
+  </script>
+
+
+</body></html>
