@@ -26,7 +26,7 @@ import { Hero } from './components/Hero';
 import { OrderTrackingView } from './components/OrderTrackingView';
 import { ProductDetailView } from './components/ProductDetailView';
 import { QuickViewModal } from './components/QuickViewModal';
-import { INITIAL_BAG, PRODUCTS, SEEDED_ORDERS, STORE_VPA } from './data/products';
+import { INITIAL_BAG, PRODUCTS, resolveProductImage, SEEDED_ORDERS, STORE_VPA } from './data/products';
 import {
   auth,
   db,
@@ -62,7 +62,12 @@ export default function App() {
       const saved = localStorage.getItem(PRODUCTS_STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          return parsed.map((p: Product) => ({
+            ...p,
+            img: resolveProductImage(Number(p.id), p.img),
+          }));
+        }
       }
     } catch {
       // Fallback to default catalog
@@ -83,7 +88,15 @@ export default function App() {
   const [bag, setBag] = useState<BagItem[]>(() => {
     try {
       const saved = localStorage.getItem(BAG_STORAGE_KEY);
-      if (saved) return JSON.parse(saved);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) {
+          return parsed.map((item: BagItem) => ({
+            ...item,
+            img: resolveProductImage(Number(item.id), item.img),
+          }));
+        }
+      }
     } catch {
       // Fallback to initial bag
     }
@@ -93,7 +106,20 @@ export default function App() {
   const [orders, setOrders] = useState<OrderRecord[]>(() => {
     try {
       const saved = localStorage.getItem(ORDERS_STORAGE_KEY);
-      if (saved) return JSON.parse(saved);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) {
+          return parsed.map((ord: OrderRecord) => ({
+            ...ord,
+            items: Array.isArray(ord.items)
+              ? ord.items.map((item) => ({
+                  ...item,
+                  img: resolveProductImage(Number(item.id), item.img),
+                }))
+              : [],
+          }));
+        }
+      }
     } catch {
       // Fallback to seeded orders
     }
@@ -108,6 +134,7 @@ export default function App() {
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const toastTimerRef = useRef<number | null>(null);
   const seededProductsOnceRef = useRef<boolean>(false);
+  const legacyAidaProductIdsRef = useRef<number[]>([]);
 
   // Test Firestore connection once on boot
   useEffect(() => {
@@ -149,10 +176,15 @@ export default function App() {
           return;
         }
         setFirestoreHasProducts(true);
+        const legacyIds: number[] = [];
         const remoteProducts = snapshot.docs.map((docSnap) => {
           const data = docSnap.data() as Product;
+          const id = Number(data.id);
+          if (typeof data.img === 'string' && data.img.includes('lh3.googleusercontent.com/aida/')) {
+            legacyIds.push(id);
+          }
           return {
-            id: Number(data.id),
+            id,
             name: data.name,
             brand: data.brand,
             category: data.category,
@@ -161,7 +193,7 @@ export default function App() {
             reviewCount: Number(data.reviewCount),
             sizes: Array.isArray(data.sizes) ? data.sizes.map(Number) : [8, 9],
             stock: data.stock,
-            img: data.img,
+            img: resolveProductImage(id, data.img),
             desc: data.desc,
             upperMaterial: data.upperMaterial,
             soleConstruction: data.soleConstruction,
@@ -170,6 +202,7 @@ export default function App() {
             careNote: data.careNote,
           } satisfies Product;
         });
+        legacyAidaProductIdsRef.current = legacyIds;
         remoteProducts.sort((a, b) => {
           const aNew = a.id > 8 ? 1 : 0;
           const bNew = b.id > 8 ? 1 : 0;
@@ -177,6 +210,10 @@ export default function App() {
           return aNew === 1 ? b.id - a.id : a.id - b.id;
         });
         setProducts(remoteProducts);
+        setSelectedProduct((prev) => {
+          const updated = remoteProducts.find((p) => p.id === prev.id);
+          return updated || prev;
+        });
       },
       (error) => {
         handleFirestoreError(error, OperationType.GET, productsPath);
@@ -185,20 +222,38 @@ export default function App() {
     return () => unsubscribe();
   }, []);
 
-  // Seed default catalog into Firestore once when an authorized admin signs in and Firestore is empty
+  // Seed default catalog or heal legacy Google AIDA image URLs in Firestore once when an authorized admin signs in
   useEffect(() => {
-    if (!authReady || !user || !isAdmin || firestoreHasProducts !== false || seededProductsOnceRef.current) {
+    if (!authReady || !user || !isAdmin || firestoreHasProducts === null || seededProductsOnceRef.current) {
       return;
     }
+    if (firestoreHasProducts === false) {
+      seededProductsOnceRef.current = true;
+      void Promise.all(
+        PRODUCTS.map((p) =>
+          setDoc(doc(db, 'products', String(p.id)), {
+            ...p,
+            createdAt: serverTimestamp(),
+            updatedAt: serverTimestamp(),
+          }).catch((error) => {
+            handleFirestoreError(error, OperationType.WRITE, `products/${p.id}`);
+          })
+        )
+      );
+      return;
+    }
+
+    const legacyIds = legacyAidaProductIdsRef.current;
+    if (legacyIds.length === 0) return;
+
     seededProductsOnceRef.current = true;
     void Promise.all(
-      PRODUCTS.map((p) =>
-        setDoc(doc(db, 'products', String(p.id)), {
-          ...p,
-          createdAt: serverTimestamp(),
+      PRODUCTS.filter((p) => legacyIds.includes(p.id)).map((p) =>
+        updateDoc(doc(db, 'products', String(p.id)), {
+          img: p.img,
           updatedAt: serverTimestamp(),
-        }).catch((error) => {
-          handleFirestoreError(error, OperationType.WRITE, `products/${p.id}`);
+        }).catch(() => {
+          // Ignore if doc was intentionally deleted by admin
         })
       )
     );
@@ -230,7 +285,12 @@ export default function App() {
             invoiceNumber: data.invoiceNumber || `INV-${orderId}`,
             placedAt: data.placedAt || '',
             estimatedDelivery: data.estimatedDelivery || '',
-            items: Array.isArray(data.items) ? data.items : [],
+            items: Array.isArray(data.items)
+              ? data.items.map((item) => ({
+                  ...item,
+                  img: resolveProductImage(Number(item.id), item.img),
+                }))
+              : [],
             subtotal: Number(data.subtotal || 0),
             shipping: Number(data.shipping || 0),
             total: Number(data.total || 0),

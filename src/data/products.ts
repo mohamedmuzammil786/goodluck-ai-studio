@@ -1,38 +1,45 @@
+import heroShowcaseImg from '../assets/images/hero_footwear_showcase_1796226860221.jpg';
+import kensingtonDerbyImg from '../assets/images/kensington_leather_derby_1796226860402.jpg';
+import mayfairChelseaBootImg from '../assets/images/mayfair_chelsea_boot.svg';
+import milanoLoaferImg from '../assets/images/milano_suede_loafer_1796226859517.jpg';
+import sandstoneTrainerImg from '../assets/images/sandstone_retro_trainer.svg';
+import savileOxfordImg from '../assets/images/savile_cognac_oxford_1796226862732.jpg';
+import solisMuleImg from '../assets/images/solis_leather_mule.svg';
+import stratosRunnerImg from '../assets/images/stratos_knit_runner_1796226860833.jpg';
+import veronaSneakerImg from '../assets/images/verona_court_sneaker_1796226861424.jpg';
 import { BagItem, CategoryShowcase, OrderRecord, Product } from '../types/store';
 
-export const HERO_IMAGE_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDq9yWCCkc5tRmfi5kohATBoWPlS2DdgQz9CKQMPnFBVNp0B7v-o2KNlWW22FeX9-afQ47e2z-pnpPpZlW3fpNdBbVNUKpNfGU9s-p8SNmq4t7VTQ4RZBBWCfs7-WvLLCySLq92FI_k8CjVbd-eGs_mfqsSLr971r7LUl5c_ltCHdSVpkWIPgf2xyWaY_WE-obimxKp7t36jRTvCOipAXxx0kBeqtbg7v_UV0Aptl1uQjZuc_LsIYU';
+export const HERO_IMAGE_URL = heroShowcaseImg;
 
-export const ABOUT_IMAGE_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrAudJBkNRwaWzRCreCbj1U0qB5ymaJKUiMySdYaVCPeoxhDdpFKaubLheQJiEugAdSAdenW-KNEk9CD6NqGiEoXNPD91ApThoRcBC1WCZEFuXkM3smHfWpKQTRGKWVyI3dmfyUjoyL9wWjiTasoaZXWt4TyJbQBUuWJGMu6UyIH9lyvcGToR0y7Wxfx4aYeQKctOXH-kiHnVgDyYndMzrvMCqJB6F527jg4ijCtMZAfupXVlTczNHLEtVo';
+export const ABOUT_IMAGE_URL = savileOxfordImg;
 
 export const CATEGORY_SHOWCASES: CategoryShowcase[] = [
   {
     id: 'Sneakers',
     title: 'Sneakers',
     subtitle: 'Court & lifestyle silhouettes',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrB6657d1njxv7yhsE_jDMYUJj29JGAYq3MpvxOwwbFa8sslJ-Jfxs_mDcCqLVdh68k_s7ZF_iZDtOWLU9E7oaFxV7sDVdNb1NnAyTrx2U5cP3v-ftUYA0WbKBEyP2rnJwAkgPvnII-oKfmh0GSZqmy11hX0NJEGz4ZgIiVGe9hmadUSj_-41NmAoebvsco_vOfVxJWUL1-3J5y6dPawBTomPFqC9Ad6syBg_GJFhCYwetjCcNQrq_LxkGftE6o',
+    img: veronaSneakerImg,
     alt: 'Minimalist Cream Court Sneaker',
   },
   {
     id: 'Formal',
     title: 'Formal Leather',
     subtitle: 'Derbies, Oxfords & tailored pairs',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDim150iAsQvGa4li-nnR76j1iF3rEKE18J_lwSO_cf6vNvv4R9WeRQDwixgiDr_v47x4qdecc6oudnzxFUq-icgtHrZqg3G00_zhKbrYhcxcY_kqXECwrOKfa5D7feiy8KJHGrOodctZMaMj3IL6fZxOgaJCO6u-AvB-MeYIMwL3NncLjIen8210d5HkU3lQwMnn0T__P4Fzfhb_J0JhKYiGqzn8_2BIhuu_KaJQ33nHxbPtfobMUJ1esW',
+    img: kensingtonDerbyImg,
     alt: 'Black Leather Derby Dress Shoe',
   },
   {
     id: 'Running',
     title: 'Running',
     subtitle: 'Engineered knit & responsive foam',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrA5Jil8H6MiGxfpNcjUs89ooFGjfVm1BBawJa8_Nx_ZKDjo2c_yNop_JqjZKIqmwwMJTWKo2d51MAQZWiKBBtR0hzEE9jfIMHI3u93_8iTqAheZZ-o4g-pVzYNsn25y3rdZBUWqN6raHQw89MAZCbvzbh9qrjemiwN0Slos4OD3rbV50VRC0tp2W-kpaU-0R8L0Wf67J_tm4kKnRrFwXOVZeFLrYkeCqGfmd63wojQ37FFYXKPhzup2MQ3N',
+    img: stratosRunnerImg,
     alt: 'Onyx Knit Performance Runner',
   },
   {
     id: 'Loafers & Boots',
     title: 'Loafers & Boots',
     subtitle: 'Slip-on suede & Chelsea boots',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBXEKAeQztxwDKZTmIALJnAh5iP-hv6dYD4fRrWCzz8bb7eBNesixPu-tidpi1QVfry_6biocgQDQWWKtH3gCd_Oss3z75jlxSc0Vh0yg9I7tXOZkDvjMIscB6gHC12dMg9lE_S8YW1Lpfn5c1Na7cRJRLrZJRahYwKbjzr9OvfMmvgSj0NzWJna0Oa4LfDNDkLs-CFkeO9yV2soeilx3I862hRb1w-lEiMeCwrRpDjF8DPohD7fNahVD424RE86g',
+    img: milanoLoaferImg,
     alt: 'Espresso Suede Penny Loafer',
   },
 ];
@@ -48,7 +55,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 142,
     sizes: [7, 8, 9, 10, 11],
     stock: 'In Stock',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDim150iAsQvGa4li-nnR76j1iF3rEKE18J_lwSO_cf6vNvv4R9WeRQDwixgiDr_v47x4qdecc6oudnzxFUq-icgtHrZqg3G00_zhKbrYhcxcY_kqXECwrOKfa5D7feiy8KJHGrOodctZMaMj3IL6fZxOgaJCO6u-AvB-MeYIMwL3NncLjIen8210d5HkU3lQwMnn0T__P4Fzfhb_J0JhKYiGqzn8_2BIhuu_KaJQ33nHxbPtfobMUJ1esW',
+    img: kensingtonDerbyImg,
     desc: 'Full-grain calfskin derby with breathable leather lining and stacked heel.',
     upperMaterial: '1.8mm Vegetable-Tanned Box Calfskin',
     soleConstruction: 'Blake-stitched leather outsole with rubber forepart',
@@ -66,7 +73,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 218,
     sizes: [6, 7, 8, 9, 10],
     stock: 'In Stock',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrB6657d1njxv7yhsE_jDMYUJj29JGAYq3MpvxOwwbFa8sslJ-Jfxs_mDcCqLVdh68k_s7ZF_iZDtOWLU9E7oaFxV7sDVdNb1NnAyTrx2U5cP3v-ftUYA0WbKBEyP2rnJwAkgPvnII-oKfmh0GSZqmy11hX0NJEGz4ZgIiVGe9hmadUSj_-41NmAoebvsco_vOfVxJWUL1-3J5y6dPawBTomPFqC9Ad6syBg_GJFhCYwetjCcNQrq_LxkGftE6o',
+    img: veronaSneakerImg,
     desc: 'Minimalist low-top court silhouette in supple cream nappa leather.',
     upperMaterial: 'Supple Full-Grain Cream Nappa Leather',
     soleConstruction: 'Sidewall-stitched Margom-profile natural rubber cupsole',
@@ -84,7 +91,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 96,
     sizes: [7, 8, 9, 10, 11],
     stock: 'In Stock',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrA5Jil8H6MiGxfpNcjUs89ooFGjfVm1BBawJa8_Nx_ZKDjo2c_yNop_JqjZKIqmwwMJTWKo2d51MAQZWiKBBtR0hzEE9jfIMHI3u93_8iTqAheZZ-o4g-pVzYNsn25y3rdZBUWqN6raHQw89MAZCbvzbh9qrjemiwN0Slos4OD3rbV50VRC0tp2W-kpaU-0R8L0Wf67J_tm4kKnRrFwXOVZeFLrYkeCqGfmd63wojQ37FFYXKPhzup2MQ3N',
+    img: stratosRunnerImg,
     desc: 'Engineered 3D knit upper paired with dual-density responsive cushioning.',
     upperMaterial: 'Breathable Single-Piece 3D Engineered Knit',
     soleConstruction: 'Dual-density EVA nitrogen-infused midsole with carbon shank',
@@ -102,7 +109,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 84,
     sizes: [7, 8, 9, 10],
     stock: 'Only 3 Left',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBXEKAeQztxwDKZTmIALJnAh5iP-hv6dYD4fRrWCzz8bb7eBNesixPu-tidpi1QVfry_6biocgQDQWWKtH3gCd_Oss3z75jlxSc0Vh0yg9I7tXOZkDvjMIscB6gHC12dMg9lE_S8YW1Lpfn5c1Na7cRJRLrZJRahYwKbjzr9OvfMmvgSj0NzWJna0Oa4LfDNDkLs-CFkeO9yV2soeilx3I862hRb1w-lEiMeCwrRpDjF8DPohD7fNahVD424RE86g',
+    img: milanoLoaferImg,
     desc: 'Hand-stitched suede penny loafer with flexible leather outsole.',
     upperMaterial: 'Water-Repellent Italian Split Suede in Espresso',
     soleConstruction: 'Hand-sewn apron & flexible flex-welt leather outsole',
@@ -120,7 +127,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 117,
     sizes: [8, 9, 10, 11],
     stock: 'In Stock',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMumrsPtb8d7de5Uq1tFc1M2vW9L5EKGAD3d1DrIrakkny_KMnv76nbnVtQXWqsCvku1EPAzJK2IOg68GDmfHG2j0SUumxRiL4qTJQy2wMtPI427nIik8nB_9Wj8j1mxKJOvQwZUTbvo4CnrkRbLPwYlxBO_CVGC3etGJTnyIMOTx7IEkMUR2Ne3XDrzx-_Ogvn5-nE_xWu39cLclrmHen-CBM1y3Za2mquvD60TceJJ7T56A0HuMl1Mlx8g',
+    img: mayfairChelseaBootImg,
     desc: 'Ankle-high calfskin Chelsea boot with elasticated gussets and storm welt.',
     upperMaterial: 'Whole-Cut Aniline Calfskin with Heavy-Gauge Elastic',
     soleConstruction: '360° Storm-Welted Commando-Lite Rubber Lug Sole',
@@ -138,7 +145,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 163,
     sizes: [6, 7, 8, 9, 10],
     stock: 'In Stock',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrB4hODCHEJdnt1SdneHeNGBbHmolc_mmm_Sljr-ZZCFlj1SQ_mxgI72ncjj9-5UPM7ulmL-RWd3QHSHlpdenWQJHobnC62-Of4qvHT6Sx0heher4RiDVX6Vi_-Py5pukESBxgJeno9mYOcKS-tJkskZqpCztb0ukzym_SW_wzHbu7BCxxmCR7EfuQzKP6AaYQ9To29NBSD3Jsj72jlP6YWcZu4FI36LhSPOqbJlaIXCYPwo5LUL32XOMeY6XA',
+    img: sandstoneTrainerImg,
     desc: 'Warm beige suede and mesh retro runner built for all-day city walking.',
     upperMaterial: 'Brushed Nubuck Suede & Heritage Ripstop Mesh',
     soleConstruction: 'Sculpted EVA wedge midsole with gum waffle tread',
@@ -156,7 +163,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 129,
     sizes: [7, 8, 9, 10],
     stock: 'Only 2 Left',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrAudJBkNRwaWzRCreCbj1U0qB5ymaJKUiMySdYaVCPeoxhDdpFKaubLheQJiEugAdSAdenW-KNEk9CD6NqGiEoXNPD91ApThoRcBC1WCZEFuXkM3smHfWpKQTRGKWVyI3dmfyUjoyL9wWjiTasoaZXWt4TyJbQBUuWJGMu6UyIH9lyvcGToR0y7Wxfx4aYeQKctOXH-kiHnVgDyYndMzrvMCqJB6F527jg4ijCtMZAfupXVlTczNHLEtVo',
+    img: savileOxfordImg,
     desc: 'Burnished tan leather Oxford with closed lacing and memory-foam footbed.',
     upperMaterial: 'Hand-Burnished French Crust Leather in Cognac',
     soleConstruction: 'Goodyear-welted oak-bark leather sole with brass waist pegs',
@@ -174,7 +181,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 74,
     sizes: [6, 7, 8, 9, 10],
     stock: 'In Stock',
-    img: 'https://lh3.googleusercontent.com/aida/ALJJyrC2Sb1cb6G9qWAYFL51ZNscAdZsxAREl9qjAIlZwKU79hpsUgg3Ps73qmCadaFb4g6kQkbI4tTE-_Zq_GuUWnMh6vWa5G6KeyjQ-gzwot0EZRlGAvmUs0HVvCcaBOAFUUeCF_1w7Rv5ngv1F4gohwCXuV5YhTprZMM6q40oY6YtI11XPADT8g6k-vUNYmCX_xifm_5fc57tWrznKl8dTTRZLxbaAdf6DDWUes26UZIktNa7DFwGathB_w',
+    img: solisMuleImg,
     desc: 'Contoured cork-and-leather slip-on mule for effortless studio wear.',
     upperMaterial: 'Oil-Tanned Pull-Up Saddle Leather',
     soleConstruction: 'Anatomical Portuguese cork footbed & crepe outsole',
@@ -183,6 +190,23 @@ export const PRODUCTS: Product[] = [
     careNote: 'Condition leather straps lightly if exposed to dry weather.',
   },
 ];
+
+const DEFAULT_PRODUCT_IMAGE_BY_ID: Record<number, string> = Object.fromEntries(
+  PRODUCTS.map((p) => [p.id, p.img])
+);
+
+export function resolveProductImage(productId: number, img?: string): string {
+  if (
+    !img ||
+    img.includes('lh3.googleusercontent.com/aida/') ||
+    img.startsWith('/src/assets/images/') ||
+    img.startsWith('./assets/') ||
+    img.startsWith('/assets/')
+  ) {
+    return DEFAULT_PRODUCT_IMAGE_BY_ID[productId] || veronaSneakerImg;
+  }
+  return img;
+}
 
 export const INITIAL_BAG: BagItem[] = [
   {

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Footprints } from 'lucide-react';
 
 interface ShoeImageProps {
@@ -10,6 +10,10 @@ interface ShoeImageProps {
 
 export function ShoeImage({ src, alt, className = '', fallbackLabel }: ShoeImageProps) {
   const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    setFailed(false);
+  }, [src]);
 
   if (failed || !src) {
     return (

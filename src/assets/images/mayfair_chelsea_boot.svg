@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#E6DDD0"/>
+    </linearGradient>
+    <linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFD5C5"/>
+      <stop offset="100%" stop-color="#C9BCA8"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#353431"/>
+      <stop offset="45%" stop-color="#1E1D1B"/>
+      <stop offset="100%" stop-color="#111110"/>
+    </linearGradient>
+    <linearGradient id="gusset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D2B28"/>
+      <stop offset="100%" stop-color="#181715"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Subtle editorial wall shadow -->
+  <polygon points="0,430 800,410 800,600 0,600" fill="#DDD3C3" opacity="0.55"/>
+
+  <!-- Travertine plinth -->
+  <rect x="130" y="420" width="540" height="36" rx="3" fill="#EAE2D4"/>
+  <rect x="130" y="454" width="540" height="58" rx="3" fill="url(#plinth)"/>
+  <line x1="130" y1="454" x2="670" y2="454" stroke="#B6A893" stroke-width="1.5"/>
+
+  <!-- Boot contact shadow -->
+  <ellipse cx="405" cy="434" rx="195" ry="15" fill="#43382C" opacity="0.28" filter="url(#softShadow)"/>
+
+  <!-- Back boot (subtle depth) -->
+  <g transform="translate(-45,-16) scale(0.95)" opacity="0.92">
+    <path d="M292,162 C328,154 374,154 398,164 L414,274 C446,304 510,322 572,340 C594,347 602,366 592,384 C578,396 520,398 446,396 L284,394 L276,368 L280,224 C280,192 284,170 292,162 Z" fill="#181716"/>
+    <path d="M276,392 L594,392 L592,408 L442,412 L428,402 L348,402 L342,412 L274,410 Z" fill="#2A2724"/>
+  </g>
+
+  <!-- Foreground Chelsea Boot -->
+  <g>
+    <!-- Pull tab -->
+    <path d="M274,142 C270,126 286,124 290,144 L292,172 L276,174 Z" fill="#1B1A18" stroke="#47443F" stroke-width="1.5"/>
+    <!-- Boot upper -->
+    <path d="M286,162 C326,154 376,156 404,166 L418,284 C452,316 518,334 584,352 C608,359 616,378 604,396 C590,410 532,412 454,410 L282,408 L272,380 L278,228 C278,194 280,170 286,162 Z" fill="url(#leather)"/>
+    <!-- Highlight sheen along vamp and shaft -->
+    <path d="M408,288 C446,322 508,340 572,358 C584,362 590,370 582,374 C520,362 456,342 414,306 Z" fill="#FFFFFF" opacity="0.09"/>
+    <path d="M300,174 C332,168 366,169 390,176 L392,202 C362,196 328,195 298,200 Z" fill="#FFFFFF" opacity="0.06"/>
+
+    <!-- Elastic gusset panel -->
+    <path d="M326,184 C346,180 370,182 384,188 L384,318 C362,332 338,330 322,314 Z" fill="url(#gusset)" stroke="#49453F" stroke-width="1.5"/>
+    <!-- Ribbed texture lines on elastic -->
+    <g stroke="#3E3B36" stroke-width="1.2" opacity="0.65">
+      <line x1="334" y1="184" x2="332" y2="320"/>
+      <line x1="344" y1="183" x2="342" y2="324"/>
+      <line x1="354" y1="183" x2="352" y2="325"/>
+      <line x1="364" y1="184" x2="362" y2="324"/>
+      <line x1="374" y1="186" x2="372" y2="320"/>
+    </g>
+
+    <!-- Storm welt & stitching -->
+    <path d="M272,404 L605,404 L602,413 L271,413 Z" fill="#3B2E24"/>
+    <line x1="276" y1="408" x2="598" y2="408" stroke="#A07D5C" stroke-width="1.4" stroke-dasharray="4 4"/>
+
+    <!-- Commando lug sole & heel -->
+    <path d="M270,413 L603,413 L598,427 L580,430 L568,426 L556,430 L544,426 L532,430 L520,426 L508,430 L496,426 L484,430 L472,426 L460,430 L440,428 L428,418 L356,418 L350,433 L272,433 Z" fill="#181715"/>
+    <rect x="275" y="416" width="72" height="5" fill="#4A392B" opacity="0.65"/>
+  </g>
+</svg>
