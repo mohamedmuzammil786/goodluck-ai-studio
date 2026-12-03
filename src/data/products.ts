@@ -195,17 +195,35 @@ const DEFAULT_PRODUCT_IMAGE_BY_ID: Record<number, string> = Object.fromEntries(
   PRODUCTS.map((p) => [p.id, p.img])
 );
 
-export function resolveProductImage(productId: number, img?: string): string {
-  if (
-    !img ||
-    img.includes('lh3.googleusercontent.com/aida/') ||
-    img.startsWith('/src/assets/images/') ||
+const LEGACY_ASSET_PATTERNS = [
+  'lh3.googleusercontent.com/aida/',
+  '/src/assets/images/',
+  '/assets/hero_footwear_showcase',
+  '/assets/kensington_leather_derby',
+  '/assets/verona_court_sneaker',
+  '/assets/stratos_knit_runner',
+  '/assets/milano_suede_loafer',
+  '/assets/savile_cognac_oxford',
+  '/assets/mayfair_chelsea_boot',
+  '/assets/sandstone_retro_trainer',
+  '/assets/solis_leather_mule',
+];
+
+export function isLegacyAssetUrl(img?: string): boolean {
+  if (!img) return true;
+  if (img.startsWith('data:')) return false;
+  return (
     img.startsWith('./assets/') ||
-    img.startsWith('/assets/')
-  ) {
+    img.startsWith('/assets/') ||
+    LEGACY_ASSET_PATTERNS.some((pattern) => img.includes(pattern))
+  );
+}
+
+export function resolveProductImage(productId: number, img?: string): string {
+  if (isLegacyAssetUrl(img)) {
     return DEFAULT_PRODUCT_IMAGE_BY_ID[productId] || veronaSneakerImg;
   }
-  return img;
+  return img as string;
 }
 
 export const INITIAL_BAG: BagItem[] = [

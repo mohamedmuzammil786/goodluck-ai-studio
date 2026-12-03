@@ -26,7 +26,14 @@ import { Hero } from './components/Hero';
 import { OrderTrackingView } from './components/OrderTrackingView';
 import { ProductDetailView } from './components/ProductDetailView';
 import { QuickViewModal } from './components/QuickViewModal';
-import { INITIAL_BAG, PRODUCTS, resolveProductImage, SEEDED_ORDERS, STORE_VPA } from './data/products';
+import {
+  INITIAL_BAG,
+  isLegacyAssetUrl,
+  PRODUCTS,
+  resolveProductImage,
+  SEEDED_ORDERS,
+  STORE_VPA,
+} from './data/products';
 import {
   auth,
   db,
@@ -180,7 +187,7 @@ export default function App() {
         const remoteProducts = snapshot.docs.map((docSnap) => {
           const data = docSnap.data() as Product;
           const id = Number(data.id);
-          if (typeof data.img === 'string' && data.img.includes('lh3.googleusercontent.com/aida/')) {
+          if (isLegacyAssetUrl(data.img)) {
             legacyIds.push(id);
           }
           return {
